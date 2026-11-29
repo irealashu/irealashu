@@ -1,88 +1,87 @@
 <div align="center">
 
-# Ashutosh Singh
+# Ashutosh Singh (`@irealashu`)
 
-### Associate - Cyber & Digital Risk Advisory | Systems, Android & Web Tooling
+**Cyber & Digital Risk Associate @ PwC India**
 
-[![PwC Advisory](https://img.shields.io/badge/PwC-Cyber%20%26%20Digital%20Risk-D04A02?style=for-the-badge&logo=shield&logoColor=white)](https://www.pwc.in/)
-[![Website](https://img.shields.io/badge/Website-irealashu.in-0ea5e9?style=for-the-badge&logo=google-chrome&logoColor=white)](https://irealashu.in/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-irealashu-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/irealashu/)
-[![GitHub](https://img.shields.io/badge/GitHub-@irealashu-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/irealashu)
+[![Website](https://img.shields.io/badge/Website-irealashu.in-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://irealashu.in/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-irealashu-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/irealashu/)
+[![PwC India](https://img.shields.io/badge/PwC_India-Cyber_%26_Digital_Risk-D04A02?style=for-the-badge)](https://www.pwc.in/)
+[![GitHub](https://img.shields.io/badge/GitHub-%40irealashu-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/irealashu)
+
+[About](#about) · [Projects](#projects) · [Tech Stack](#tech-stack)
 
 </div>
 
 ---
 
-## About Me
+## About
 
-I work as a Cyber & Digital Risk Associate at PwC India. Outside of advisory work, I engineer practical software—ranging from low-level Android utilities and compiler experiments to privacy-focused client-side web tools.
+I work at the intersection of **cybersecurity, digital risk, and systems engineering**, building practical developer tools, Android utilities, and privacy-preserving web applications.
 
-I explore systems from first principles. Most of my projects start with a simple question: *"How does this work under the hood, and can I engineer a cleaner, local-first alternative?"*
+### Engineering Philosophy
 
-- **Advisory & Risk:** Cyber risk assessment, internal controls, computerized system validation (CSV), and digital resilience.
-- **Systems & Android:** Terminal utilities, APK packaging, Shizuku ADB privilege integration, and native Kotlin engines.
-- **Modern Web:** Local-first, private-by-design applications built with TypeScript, React, Vite, and Tailwind CSS.
+- **Local-First Privacy:** Sensitive workflows—from PKI management to document and binary inspection—belong client-side without server-side uploads or telemetry.
+- **Minimalist Performance:** Favor zero-dependency architectures, direct compilation targets, and fast time-to-first-byte over bloated abstractions.
+- **Transparent Internals:** Build tools that expose low-level platform mechanics cleanly, across Linux binaries, network protocols, and Android privilege boundaries.
 
 ---
 
-## Tech Stack & Tooling
+## Projects
 
-| Domain | Tools & Technologies |
+### Systems, Compilers & Security Tooling
+
+| Project | Stack | Description | Links |
+| :--- | :--- | :--- | :--- |
+| **Axil** | TypeScript | Keyword-free, zero-dependency language compiling directly to standalone Linux x86-64 ELF binaries. | [Repo](https://github.com/irealashu/Axil) · [Live](https://irealashu.github.io/Axil/) |
+| **CertStudio** | TypeScript | Browser-based X.509 certificate generator and PKI toolkit with a local CA vault and OpenSSL translation. | [Repo](https://github.com/irealashu/CertStudio) · [Live](https://irealashu.github.io/CertStudio/) |
+| **Netvok-Tools** | TypeScript | IPv4 CIDR, subnet masking, and broadcast calculator. | [Repo](https://github.com/irealashu/Netvok-Tools) · [Live](https://irealashu.github.io/Netvok-Tools/) |
+| **PyW_Studio** | TypeScript | IDE and lifecycle workspace for packaging Python `.pyw`/`.py` apps into standalone Windows `.exe` binaries via PyInstaller. | [Repo](https://github.com/irealashu/PyW_Studio) · [Live](https://irealashu.github.io/PyW_Studio/) |
+
+### Android Systems, Networking & Utilities
+
+| Project | Stack | Description | Links |
+| :--- | :--- | :--- | :--- |
+| **ApexShell** | Kotlin | Multi-environment Android terminal emulator bridging non-root shell, Shizuku ADB privileges, and root. | [Repo](https://github.com/irealashu/ApexShell) |
+| **Andro-NetUtils** | Kotlin | Android network diagnostic, protocol analysis, and defensive security auditing suite. | [Repo](https://github.com/irealashu/Andro-NetUtils) |
+| **AppMatrix-Pro** | Kotlin | Android package inspector for auditing app flags, manifest signatures, and runtime permissions. | [Repo](https://github.com/irealashu/AppMatrix-Pro) |
+| **MeshDrop** | Kotlin | Zero-router P2P Android utility and ADB/file bridge built with Jetpack Compose. | [Repo](https://github.com/irealashu/MeshDrop) |
+| **APK-Editor** | TypeScript | Browser-based Android APK inspection, metadata/resource editing, and local signed rebuild tool. | [Repo](https://github.com/irealashu/APK-Editor) · [Live](https://irealashu.github.io/APK-Editor/) |
+
+### Client-Side Productivity & Developer Workspaces
+
+| Project | Stack | Description | Links |
+| :--- | :--- | :--- | :--- |
+| **Excel_Toolkit** | TypeScript / WebAssembly | 100% browser-only spreadsheet engine, format converter, data cleaner, diff/join, and VBA macro auditor. | [Repo](https://github.com/irealashu/Excel_Toolkit) · [Live](https://irealashu.github.io/Excel_Toolkit/) |
+| **PDF_Toolkit** | TypeScript | Privacy-first PDF manipulator for merging, splitting, and converting client-side. | [Repo](https://github.com/irealashu/PDF_Toolkit) · [Live](https://irealashu.github.io/PDF_Toolkit/) |
+| **WebCode** | JavaScript | Universal in-browser IDE and live-preview playground for HTML/CSS/JS. | [Repo](https://github.com/irealashu/WebCode) · [Live](https://irealashu.github.io/WebCode/) |
+| **CalcMate** | TypeScript | Minimalist client-side calculator for everyday numerical workflows. | [Repo](https://github.com/irealashu/CalcMate) · [Live](https://irealashu.github.io/CalcMate/) |
+
+### Interactive Science, Design & Web Apps
+
+| Project | Stack | Description | Links |
+| :--- | :--- | :--- | :--- |
+| **Portfolio** | TypeScript | Personal website engineered for zero bloat and fast TTFB (live site linked in header). | [Repo](https://github.com/irealashu/Portfolio) |
+| **Subatomic** | TypeScript | Interactive scientific reference for elementary particles, the Standard Model, Feynman diagrams, and fundamental forces. | [Repo](https://github.com/irealashu/Subatomic) · [Live](https://irealashu.github.io/Subatomic/) |
+| **Periodic-Table** | TypeScript | Dynamic periodic table covering orbital configurations and elemental periodicity. | [Repo](https://github.com/irealashu/Periodic-Table) · [Live](https://irealashu.github.io/Periodic-Table/) |
+| **Color-Encyclopedia** | TypeScript | Color analyzer with HEX/RGB/HSL conversion, palette generation, and WCAG contrast audits. | [Repo](https://github.com/irealashu/Color-Encyclopedia) · [Live](https://irealashu.github.io/Color-Encyclopedia/) |
+| **Chess** | Kotlin | Native Android chess app with board serialization, legal move validation, and custom game loop. | [Repo](https://github.com/irealashu/Chess) |
+| **Sudoku** | JavaScript | Responsive web Sudoku with custom puzzle generation and a backtracking solver. | [Repo](https://github.com/irealashu/Sudoku) · [Live](https://irealashu.github.io/Sudoku/) |
+| **TEYVAT-HUB** | TypeScript | TypeScript web hub project. | [Repo](https://github.com/irealashu/TEYVAT-HUB) |
+
+---
+
+## Tech Stack
+
+| Domain | Technologies |
 | :--- | :--- |
-| **Languages** | ![Kotlin](https://img.shields.io/badge/Kotlin-0d1117?style=flat-square&logo=kotlin&logoColor=7F52FF&labelColor=161b22) ![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=3178C6&labelColor=161b22) ![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=F7DF1E&labelColor=161b22) ![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=3776AB&labelColor=161b22) ![Rust](https://img.shields.io/badge/Rust-0d1117?style=flat-square&logo=rust&logoColor=DEA584&labelColor=161b22) |
-| **Android & Low-Level** | ![Android](https://img.shields.io/badge/Android%20SDK-0d1117?style=flat-square&logo=android&logoColor=3DDC84&labelColor=161b22) ![Linux](https://img.shields.io/badge/Linux-0d1117?style=flat-square&logo=linux&logoColor=FCC624&labelColor=161b22) ![Shell](https://img.shields.io/badge/Shell-0d1117?style=flat-square&logo=gnu-bash&logoColor=4EAA25&labelColor=161b22) ![Termux](https://img.shields.io/badge/Termux-0d1117?style=flat-square&logo=termux&logoColor=white&labelColor=161b22) |
-| **Web Engineering** | ![React](https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=61DAFB&labelColor=161b22) ![Vite](https://img.shields.io/badge/Vite-0d1117?style=flat-square&logo=vite&logoColor=646CFF&labelColor=161b22) ![Tailwind CSS](https://img.shields.io/badge/Tailwind-0d1117?style=flat-square&logo=tailwindcss&logoColor=06B6D4&labelColor=161b22) ![HTML5](https://img.shields.io/badge/HTML5-0d1117?style=flat-square&logo=html5&logoColor=E34F26&labelColor=161b22) |
-| **Infra & Security** | ![Git](https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git&logoColor=F05032&labelColor=161b22) ![GitHub Actions](https://img.shields.io/badge/Actions-0d1117?style=flat-square&logo=githubactions&logoColor=2088FF&labelColor=161b22) ![Wireshark](https://img.shields.io/badge/Wireshark-0d1117?style=flat-square&logo=wireshark&logoColor=1679A7&labelColor=161b22) ![Docker](https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=2496ED&labelColor=161b22) |
-
----
-
-## Projects Directory
-
-### Android & Systems Engineering
-
-| Project | Description | Stack | Repo |
-| :--- | :--- | :--- | :---: |
-| **ApexShell** | Multi-environment Android terminal emulator bridging non-root shell, Shizuku (ADB privileges), and root execution. | `Kotlin` `Android` | [Code](https://github.com/irealashu/ApexShell) |
-| **Andro-NetUtils** | Mobile network auditing suite providing packet diagnostics, interface probing, and defensive inspection. | `Kotlin` `Networking` | [Code](https://github.com/irealashu/Andro-NetUtils) |
-| **Axil** | Experimental keyword-free language that generates standalone x86-64 Linux ELF executables without external runtimes. | `Compilers` `ELF` `x86-64` | [Code](https://github.com/irealashu/Axil) |
-| **AppMatrix-Pro** | Package inspector for Android applications to audit app flags, manifest signatures, and runtime permissions. | `Kotlin` `Android SDK` | [Code](https://github.com/irealashu/AppMatrix-Pro) |
-| **APK-Editor** | Utility to deconstruct, adapt, and inspect Android package components and manifest structures. | `TypeScript` `Android` | [Code](https://github.com/irealashu/APK-Editor) |
-| **Chess** | Native Android chess app featuring board state serialization, legal move validation, and a custom game loop. | `Kotlin` `Jetpack` | [Code](https://github.com/irealashu/Chess) |
-
----
-
-### Networking, Tools & Web Utilities
-
-| Project | Description | Stack | Repo | Site |
-| :--- | :--- | :--- | :---: | :---: |
-| **Portfolio** | High-performance personal website engineered for zero bloat, crisp typography, and fast TTFB. | `HTML5` `Tailwind` `JS` | [Code](https://github.com/irealashu/Portfolio) | [Website](https://irealashu.in/) |
-| **Netvok-Tools** | IPv4 CIDR, subnet masking, and broadcast calculator built for rapid network segment planning. | `TypeScript` `Web` | [Code](https://github.com/irealashu/Netvok-Tools) | [Launch](https://irealashu.github.io/Netvok-Tools/) |
-| **PDF_Toolkit** | Privacy-first PDF manipulator. Merges, splits, and converts files entirely client-side without network calls. | `TypeScript` `Web APIs` | [Code](https://github.com/irealashu/PDF_Toolkit) | [Launch](https://irealashu.github.io/PDF_Toolkit/) |
-| **Subatomic** | Interactive physics reference detailing the Standard Model, fundamental forces, and particle classifications. | `TypeScript` `Interactive` | [Code](https://github.com/irealashu/Subatomic) | [Launch](https://irealashu.github.io/Subatomic/) |
-| **WebCode** | Isolated in-browser code editor and live-preview sandbox for rapid HTML, CSS, and JavaScript prototyping. | `JavaScript` `DOM` | [Code](https://github.com/irealashu/WebCode) | [Launch](https://irealashu.github.io/WebCode/) |
-| **Color-Encyclopedia** | Color system analyzer with HEX/RGB/HSL conversion, palette generators, and WCAG contrast ratio audits. | `TypeScript` `CSS` | [Code](https://github.com/irealashu/Color-Encyclopedia) | [Launch](https://irealashu.github.io/Color-Encyclopedia/) |
-| **Periodic-Table** | Dynamic periodic table covering orbital configurations, chemical characteristics, and elemental periodicity. | `JavaScript` `CSS Grid` | [Code](https://github.com/irealashu/Periodic-Table) | [Launch](https://irealashu.github.io/Periodic-Table/) |
-| **CalcMate** | Minimalist client-side calculator engineered for precision everyday numerical workflows. | `TypeScript` `Web` | [Code](https://github.com/irealashu/CalcMate) | [Launch](https://irealashu.github.io/CalcMate/) |
-| **Sudoku** | Responsive web Sudoku with custom puzzle generation and an automated backtracking solver engine. | `JavaScript` `Algorithms` | [Code](https://github.com/irealashu/Sudoku) | [Launch](https://irealashu.github.io/Sudoku/) |
-
----
-
-## Areas of Focus
-
-- **Digital Risk & System Validation:** Auditing enterprise workflows against computerized compliance standards and threat vectors.
-- **Android System Layers:** Exploring Binder IPC, app sandboxing, and non-root system interaction through Shizuku.
-- **Local-First Web:** Writing lightweight tools that run entirely client-side with zero telemetry and offline persistence.
+| **Languages** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![x86-64 Assembly](https://img.shields.io/badge/x86--64_Assembly-1E293B?style=flat-square) |
+| **Web & Runtime** | ![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![Client-Side Crypto](https://img.shields.io/badge/Client--Side_Crypto-0F766E?style=flat-square) |
+| **Mobile & Systems** | ![Android SDK](https://img.shields.io/badge/Android_SDK-3DDC84?style=flat-square&logo=android&logoColor=black) ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white) ![ADB / Shizuku](https://img.shields.io/badge/ADB_%2F_Shizuku-334155?style=flat-square) ![Linux ELF](https://img.shields.io/badge/Linux_ELF-FCC624?style=flat-square&logo=linux&logoColor=black) |
+| **Security & Auditing** | ![X.509 / PKI](https://img.shields.io/badge/X.509_%2F_PKI-B91C1C?style=flat-square) ![APK & Manifest Auditing](https://img.shields.io/badge/APK_%26_Manifest_Auditing-991B1B?style=flat-square) ![Network Diagnostics](https://img.shields.io/badge/Network_Diagnostics-1D4ED8?style=flat-square) ![VBA Macro Inspection](https://img.shields.io/badge/VBA_Macro_Inspection-4338CA?style=flat-square) |
 
 ---
 
 <div align="center">
-
-### Connect & Collaborate
-
-Have a project idea, cyber risk discussion, or want to collaborate on systems tooling?
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/irealashu/)
-[![Portfolio](https://img.shields.io/badge/Website-irealashu.in-0ea5e9?style=flat-square&logo=google-chrome&logoColor=white)](https://irealashu.in/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/irealashu)
-
+<sub>Engineered for clarity, speed, and local-first security.</sub>
 </div>
