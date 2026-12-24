@@ -24,7 +24,6 @@
   <rect width="1200" height="240" rx="16" fill="url(#grid)"/>
   <rect width="1200" height="240" rx="16" fill="url(#g1)"/>
   <rect x="0.75" y="0.75" width="1198.5" height="238.5" rx="15.25" fill="none" stroke="#334155" stroke-opacity="0.55" stroke-width="1.5"/>
-  <rect x="0" y="0" width="1200" height="3" rx="1.5" fill="url(#bar)"/>
 
   <!-- Right geometric systems/security emblem -->
   <g transform="translate(1005,120)" fill="none">
