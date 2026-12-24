@@ -28,7 +28,7 @@
     <text x="432" y="0" font-size="34" font-weight="700" fill="#2DD4BF">2023</text>
     <text x="432" y="22" font-size="12.5" fill="#94A3B8">Active Since</text>
   </g>
-  <text x="28" y="150" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#64748B">github.com/irealashu · Self-hosted SVG for instant loading</text>
+  <text x="28" y="150" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#64748B">github.com/irealashu</text>
 
   <!-- Right card: Primary Languages across 24 Project Repos -->
   <rect x="612.75" y="0.75" width="586.5" height="174.5" rx="14" fill="url(#card)" stroke="#334155" stroke-opacity="0.55" stroke-width="1.5"/>
