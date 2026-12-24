@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0F766E&height=190&section=header&text=Ashutosh%20Singh&fontSize=48&fontColor=F8FAFC&fontAlignY=38&desc=Associate%20%C2%B7%20Cyber%20%26%20Digital%20Risk%20Advisory%20%40%20PwC%20India&descSize=17&descAlignY=60&descColor=CBD5E1&animation=fadeIn" alt="Ashutosh Singh Header Banner" />
+<img width="100%" src="./assets/header.svg" alt="Ashutosh Singh — Associate, Cyber & Digital Risk Advisory @ PwC India" />
 
 [![Website](https://img.shields.io/badge/Website-irealashu.in-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://irealashu.in/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-irealashu-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/irealashu/)
@@ -128,5 +128,5 @@ I work at the intersection of **cybersecurity, digital risk advisory, and system
 
 <div align="center">
   <sub>Engineered for clarity, speed, and local-first security.</sub>
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,50:1E293B,100:0F172A&height=90&section=footer" alt="Footer Banner" />
+  <img width="100%" src="./assets/footer.svg" alt="Footer Accent" />
 </div>
