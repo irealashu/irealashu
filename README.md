@@ -5,13 +5,10 @@
 
 [![Website](https://img.shields.io/badge/Website-irealashu.in-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://irealashu.in/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-irealashu-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/irealashu/)
-[![PwC India](https://img.shields.io/badge/PwC_India-Cyber_%26_Digital_Risk-D04A02?style=for-the-badge)](https://www.pwc.in/)
-[![Location](https://img.shields.io/badge/Gurugram%2C_India-1E293B?style=for-the-badge&logo=googlemaps&logoColor=14B8A6)](https://github.com/irealashu)
-[![GitHub](https://img.shields.io/badge/GitHub-%40irealashu-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/irealashu)
 
 <br/>
 
-[About](#about) &nbsp;·&nbsp; [Snapshot](#snapshot) &nbsp;·&nbsp; [Projects](#projects) &nbsp;·&nbsp; [Tech Stack](#tech-stack) &nbsp;·&nbsp; [Stats](#github-activity)
+[About](#about) &nbsp;·&nbsp; [Projects](#projects) &nbsp;·&nbsp; [Tech Stack](#tech-stack) &nbsp;·&nbsp; [Overview](#github-overview)
 
 </div>
 
@@ -19,7 +16,7 @@
 
 ## About
 
-I work at the intersection of **cybersecurity, digital risk advisory, and systems engineering** at **PwC India**, building practical developer tools, low-level Android utilities, and privacy-preserving web applications.
+I build practical developer tools, low-level Android utilities, and privacy-preserving web applications focused on security, transparency, and performance.
 
 <table>
 <tr>
@@ -43,18 +40,6 @@ I work at the intersection of **cybersecurity, digital risk advisory, and system
 </td>
 </tr>
 </table>
-
----
-
-## Snapshot
-
-<div align="center">
-
-| Public Projects | Live Web Apps | Native Android Apps | Primary Languages |
-| :---: | :---: | :---: | :---: |
-| **24** <sub>(25 repos)</sub> | **16** | **6** | **TypeScript · Kotlin · JavaScript** |
-
-</div>
 
 ---
 
@@ -117,7 +102,7 @@ I work at the intersection of **cybersecurity, digital risk advisory, and system
 
 ---
 
-## GitHub Activity
+## GitHub Overview
 
 <div align="center">
   <img width="100%" src="./assets/stats.svg" alt="GitHub Overview and Primary Languages" />
