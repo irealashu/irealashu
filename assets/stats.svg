@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 176" width="1200" height="176" role="img" aria-label="GitHub Overview and Primary Languages">
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Left card: Repository Metrics -->
+  <rect x="0.75" y="0.75" width="586.5" height="174.5" rx="14" fill="url(#card)" stroke="#334155" stroke-opacity="0.55" stroke-width="1.5"/>
+  <text x="28" y="36" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="600" letter-spacing="1.6" fill="#2DD4BF">GITHUB OVERVIEW</text>
+  <line x1="28" y1="48" x2="560" y2="48" stroke="#1E293B" stroke-width="1"/>
+
+  <g transform="translate(28,88)" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+    <text x="0" y="0" font-size="34" font-weight="700" fill="#F8FAFC">25</text>
+    <text x="0" y="22" font-size="12.5" fill="#94A3B8">Public Repos</text>
+
+    <text x="142" y="0" font-size="34" font-weight="700" fill="#38BDF8">16</text>
+    <text x="142" y="22" font-size="12.5" fill="#94A3B8">Live Web Apps</text>
+
+    <text x="292" y="0" font-size="34" font-weight="700" fill="#A78BFA">6</text>
+    <text x="292" y="22" font-size="12.5" fill="#94A3B8">Android Apps</text>
+
+    <text x="432" y="0" font-size="34" font-weight="700" fill="#2DD4BF">2023</text>
+    <text x="432" y="22" font-size="12.5" fill="#94A3B8">Active Since</text>
+  </g>
+  <text x="28" y="150" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#64748B">github.com/irealashu · Self-hosted SVG for instant loading</text>
+
+  <!-- Right card: Primary Languages across 24 Project Repos -->
+  <rect x="612.75" y="0.75" width="586.5" height="174.5" rx="14" fill="url(#card)" stroke="#334155" stroke-opacity="0.55" stroke-width="1.5"/>
+  <text x="640" y="36" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="600" letter-spacing="1.6" fill="#2DD4BF">PROJECTS BY PRIMARY LANGUAGE</text>
+  <line x1="640" y1="48" x2="1172" y2="48" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Stacked proportional bar (width 532: TS 15/24=332.5, KT 6/24=133, JS 3/24=66.5) -->
+  <clipPath id="barClip"><rect x="640" y="68" width="532" height="14" rx="7"/></clipPath>
+  <g clip-path="url(#barClip)">
+    <rect x="640" y="68" width="332.5" height="14" fill="#3178C6"/>
+    <rect x="972.5" y="68" width="133" height="14" fill="#7F52FF"/>
+    <rect x="1105.5" y="68" width="66.5" height="14" fill="#F7DF1E"/>
+  </g>
+
+  <!-- Legend -->
+  <g transform="translate(640,114)" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14">
+    <circle cx="6" cy="-4" r="5" fill="#3178C6"/>
+    <text x="18" y="1" fill="#F8FAFC" font-weight="600">TypeScript</text>
+    <text x="102" y="1" fill="#94A3B8">15 · 62.5%</text>
+
+    <circle cx="208" cy="-4" r="5" fill="#7F52FF"/>
+    <text x="220" y="1" fill="#F8FAFC" font-weight="600">Kotlin</text>
+    <text x="268" y="1" fill="#94A3B8">6 · 25.0%</text>
+
+    <circle cx="372" cy="-4" r="5" fill="#F7DF1E"/>
+    <text x="384" y="1" fill="#F8FAFC" font-weight="600">JavaScript</text>
+    <text x="462" y="1" fill="#94A3B8">3 · 12.5%</text>
+  </g>
+  <text x="640" y="150" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" fill="#64748B">Also using C++17, Python, x86-64 Assembly &amp; WebAssembly</text>
+</svg>

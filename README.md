@@ -120,8 +120,7 @@ I work at the intersection of **cybersecurity, digital risk advisory, and system
 ## GitHub Activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=irealashu&show_icons=true&hide_border=true&bg_color=0F172A&title_color=14B8A6&icon_color=38BDF8&text_color=E2E8F0&rank_icon=github" alt="Ashutosh Singh's GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=irealashu&layout=compact&hide_border=true&bg_color=0F172A&title_color=14B8A6&text_color=E2E8F0&langs_count=6" alt="Top Languages" />
+  <img width="100%" src="./assets/stats.svg" alt="GitHub Overview and Primary Languages" />
 </div>
 
 ---
